@@ -1,0 +1,163 @@
+/* ==========================================================================
+   ALÉAS — socle commun (tokens, typo, en-tête)
+   ========================================================================== */
+
+:root {
+  --paper: #f4f4f1;          /* blanc cassé, proche du fond des photos */
+  --paper-2: #ebebe7;
+  --ink: #141413;
+  --ink-2: #3a3a37;
+  --muted: #8b8a84;
+  --line: #d9d8d2;
+  --glaze: #5d7d93;          /* bleu glacé, pris dans les émaux de Liv */
+
+  --serif: "Instrument Serif", "Times New Roman", serif;
+  --sans: "Inter Tight", "Helvetica Neue", Arial, sans-serif;
+
+  --pad: clamp(16px, 2.2vw, 32px);
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);       /* circOut, comme la galerie */
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.45;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+img, video { display: block; max-width: 100%; }
+
+a { color: inherit; text-decoration: none; }
+
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+
+::selection { background: var(--ink); color: var(--paper); }
+
+:focus-visible { outline: 1px solid currentColor; outline-offset: 4px; }
+
+/* Petites capitales façon cartel de musée */
+.caps {
+  font-size: 11px;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.label {
+  font-size: 11px;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.serif { font-family: var(--serif); font-weight: 400; letter-spacing: -0.005em; }
+.serif em, em.serif { font-style: italic; }
+
+/* Lien souligné qui se dessine au survol */
+.ulink {
+  background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat;
+  transition: background-size 0.6s var(--ease);
+  padding-bottom: 1px;
+}
+.ulink:hover, .ulink:focus-visible { background-size: 100% 1px; }
+
+/* --------------------------------------------------------------------------
+   En-tête — fixe, en mix-blend difference pour rester lisible partout
+   -------------------------------------------------------------------------- */
+.site-header {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 50;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding: 18px var(--pad);
+  color: #fff;
+  mix-blend-mode: difference;
+  pointer-events: none;
+}
+.site-header > * { pointer-events: auto; }
+
+.site-header .brand {
+  font-size: 13px;
+  letter-spacing: 0.14em;
+  font-weight: 600;
+  justify-self: start;
+}
+.site-header .tagline { justify-self: center; }
+.site-header nav {
+  justify-self: end;
+  display: flex;
+  gap: clamp(14px, 2vw, 28px);
+}
+.site-header .menu-btn { display: none; justify-self: end; }
+
+@media (max-width: 820px) {
+  .site-header { grid-template-columns: 1fr auto; }
+  .site-header .tagline,
+  .site-header nav { display: none; }
+  .site-header .menu-btn { display: block; }
+}
+
+/* Menu plein écran (mobile) */
+.menu-panel {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: var(--paper);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 18px var(--pad) calc(var(--pad) + env(safe-area-inset-bottom));
+  clip-path: inset(0 0 100% 0);
+  transition: clip-path 0.8s var(--ease);
+  visibility: hidden;
+}
+.menu-panel.is-open { clip-path: inset(0 0 0 0); visibility: visible; }
+.menu-panel__top { display: flex; justify-content: space-between; align-items: center; }
+.menu-panel__top .brand { font-size: 13px; letter-spacing: 0.14em; font-weight: 600; }
+.menu-panel ul { list-style: none; margin: 0; padding: 0; }
+.menu-panel li a {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  border-top: 1px solid var(--line);
+  padding: 14px 0 10px;
+  font-size: clamp(34px, 11vw, 64px);
+  line-height: 1;
+  letter-spacing: -0.03em;
+  font-weight: 500;
+}
+.menu-panel li a span { font-size: 11px; letter-spacing: 0.09em; font-weight: 500; color: var(--muted); }
+.menu-panel__foot { display: flex; justify-content: space-between; color: var(--muted); }
+
+/* Animations d'apparition au scroll */
+[data-reveal] {
+  opacity: 0;
+  transform: translate3d(0, 28px, 0);
+  transition: opacity 1.2s var(--ease), transform 1.2s var(--ease);
+  transition-delay: var(--d, 0s);
+}
+[data-reveal].is-in { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  [data-reveal] { opacity: 1; transform: none; }
+}

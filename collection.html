@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Collection — Aléas Céramique</title>
+    <meta name="description" content="La collection Aléas en cercle : vases, plats, bols et ramequins faits main. Cliquez au centre pour entrer dans la boutique." />
+    <meta name="theme-color" content="#f4f4f1" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet" />
+  </head>
+  <body class="collection">
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="Aléas — accueil">ALÉAS</a>
+      <span class="tagline caps">Collection — <span data-count>11</span> pièces</span>
+      <nav class="caps" aria-label="Navigation principale">
+        <a class="ulink" href="./">Accueil</a>
+        <a class="ulink" href="./#ateliers">Ateliers</a>
+        <a class="ulink" href="./#lieu">Le lieu</a>
+        <a class="ulink" href="https://liv-brandberg-ceramic.sumupstore.com/">Boutique ↗</a>
+      </nav>
+      <button class="menu-btn caps" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    </header>
+
+    <div class="menu-panel" id="menu" aria-hidden="true">
+      <div class="menu-panel__top">
+        <span class="brand">ALÉAS</span>
+        <button class="menu-close caps" type="button">Fermer</button>
+      </div>
+      <ul>
+        <li><a href="./">Accueil <span>01</span></a></li>
+        <li><a href="./#ateliers">Ateliers <span>02</span></a></li>
+        <li><a href="./#lieu">Le lieu <span>03</span></a></li>
+        <li><a href="https://liv-brandberg-ceramic.sumupstore.com/">Boutique ↗ <span>04</span></a></li>
+      </ul>
+      <div class="menu-panel__foot caps">
+        <span>79 rue Rebeval</span>
+        <a href="https://www.instagram.com/aleas.ceramique/" target="_blank" rel="noopener">Instagram ↗</a>
+      </div>
+    </div>
+
+    <div id="root"></div>
+    <script type="module" src="/src/collection/main.tsx"></script>
+  </body>
+</html>

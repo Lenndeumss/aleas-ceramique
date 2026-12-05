@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Aléas — Céramique, Belleville · 79 rue Rebeval, Paris 19e</title>
+    <meta name="description" content="Aléas, atelier de céramique à Belleville. Pièces faites main, initiations au modelage et apéros céramique au 79 rue Rebeval, 75019 Paris." />
+    <meta name="theme-color" content="#f4f4f1" />
+    <meta property="og:title" content="Aléas — Céramique, Belleville" />
+    <meta property="og:description" content="Pièces faites main, ateliers et rencontres au 79 rue Rebeval, Paris 19e." />
+    <meta property="og:image" content="https://lenndeumss.github.io/aleas-ceramique/media/atelier-1024.webp" />
+    <meta property="og:url" content="https://lenndeumss.github.io/aleas-ceramique/" />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="preload" as="image" href="/media/atelier.webp" media="(min-width: 821px)" />
+  </head>
+  <body class="home">
+    <!-- ===================== EN-TÊTE ===================== -->
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="Aléas — accueil">ALÉAS</a>
+      <span class="tagline caps">Céramique — Belleville, Paris 19<sup>e</sup></span>
+      <nav class="caps" aria-label="Navigation principale">
+        <a class="ulink" href="collection.html">Collection</a>
+        <a class="ulink" href="#ateliers">Ateliers</a>
+        <a class="ulink" href="#lieu">Le lieu</a>
+        <a class="ulink" href="https://liv-brandberg-ceramic.sumupstore.com/" target="_blank" rel="noopener">Boutique ↗</a>
+      </nav>
+      <button class="menu-btn caps" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    </header>
+
+    <div class="menu-panel" id="menu" aria-hidden="true">
+      <div class="menu-panel__top">
+        <span class="brand">ALÉAS</span>
+        <button class="menu-close caps" type="button">Fermer</button>
+      </div>
+      <ul>
+        <li><a href="collection.html">Collection <span>01</span></a></li>
+        <li><a href="#ateliers">Ateliers <span>02</span></a></li>
+        <li><a href="#lieu">Le lieu <span>03</span></a></li>
+        <li><a href="https://liv-brandberg-ceramic.sumupstore.com/" target="_blank" rel="noopener">Boutique ↗ <span>04</span></a></li>
+      </ul>
+      <div class="menu-panel__foot caps">
+        <span>79 rue Rebeval</span>
+        <a href="https://www.instagram.com/aleas.ceramique/" target="_blank" rel="noopener">Instagram ↗</a>
+      </div>
+    </div>
+
+    <main>
+      <!-- ===================== HERO / AFFICHE ===================== -->
+      <section class="hero" aria-label="Aléas, céramique">
+        <div class="hero__meta caps">
+          <span>(Pop-up permanent)</span>
+          <span class="hero__meta-addr">79, rue Rebeval — 75019 Paris</span>
+          <span class="hero__status"><i class="dot" aria-hidden="true"></i>Nouvelle adresse</span>
+        </div>
+
+        <h1 class="wordmark" aria-label="Aléas">
+          <span class="wm"><span>A</span></span><span class="wm"><span>L</span></span><span class="wm"><span>É</span></span><span class="wm"><span>A</span></span><span class="wm"><span>S</span></span>
+        </h1>
+
+        <div class="hero__grid">
+          <div class="hero__aside">
+            <p class="hero__lede serif">
+              Céramique contemporaine,<br />
+              <em>façonnée à Belleville.</em>
+            </p>
+            <p class="hero__text">
+              Un atelier, un lieu de vente, une table pour mettre les mains dans la terre.
+              Des pièces faites main, pensées pour le quotidien.
+            </p>
+            <a class="hero__cta caps" href="collection.html">
+              <span class="ulink">Entrer dans la collection</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          <figure class="hero__figure">
+            <div class="hero__frame">
+              <picture class="hero__photo">
+                <source srcset="/media/atelier-1024.webp 1024w, /media/atelier.webp 2048w" sizes="(min-width: 821px) 70vw, 100vw" type="image/webp" />
+                <img src="/media/atelier.jpg" width="2048" height="1152" alt="Trois personnes penchées sur une pièce en céramique, dans un atelier." fetchpriority="high" />
+              </picture>
+              <video class="hero__video" muted loop playsinline preload="none" poster="/media/geste-poster.jpg" aria-label="Le travail à l'atelier : découpe, émaillage, cuisson.">
+                <source src="/media/geste.mp4" type="video/mp4" />
+              </video>
+            </div>
+
+            <!-- Badge rond qui tourne : clin d'œil au tour de potier -->
+            <a class="badge" href="collection.html" aria-label="Voir la collection">
+              <svg viewBox="0 0 200 200" aria-hidden="true">
+                <defs>
+                  <path id="badge-circle" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0" />
+                </defs>
+                <text>
+                  <textPath href="#badge-circle" startOffset="0">Pop-up store · Belleville · Pièces faites main ·</textPath>
+                </text>
+              </svg>
+              <span class="badge__center">Voir la<br /><em>collection</em></span>
+            </a>
+
+            <figcaption class="hero__caption">
+              <span class="label">Fig. 01</span>
+              <span class="serif"><em>La matière, le geste, la forme.</em></span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ===================== BANDEAU DÉFILANT ===================== -->
+      <div class="marquee caps" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Pièces faites main</span><i>✳</i>
+          <span>Initiations au modelage</span><i>✳</i>
+          <span>Apéros céramique</span><i>✳</i>
+          <span>79 rue Rebeval</span><i>✳</i>
+          <span>Belleville — Paris 19<sup>e</sup></span><i>✳</i>
+          <span>Pièces faites main</span><i>✳</i>
+          <span>Initiations au modelage</span><i>✳</i>
+          <span>Apéros céramique</span><i>✳</i>
+          <span>79 rue Rebeval</span><i>✳</i>
+          <span>Belleville — Paris 19<sup>e</sup></span><i>✳</i>
+        </div>
+      </div>
+
+      <!-- ===================== MANIFESTE ===================== -->
+      <section class="manifeste" aria-labelledby="manifeste-label">
+        <p class="label" id="manifeste-label" data-reveal>(Manifeste)</p>
+        <p class="manifeste__text serif" data-reveal style="--d: .1s">
+          La céramique ne se limite plus à l’objet. Elle devient un langage, une expérience
+          sensorielle, une manière d’habiter le quotidien à travers <em>la matière, le geste et la forme.</em>
+        </p>
+      </section>
+
+      <!-- ===================== L'ACCROCHAGE ===================== -->
+      <section class="accrochage" id="pieces" aria-labelledby="accrochage-title">
+        <header class="section-head">
+          <p class="label" data-reveal>(L’accrochage)</p>
+          <h2 class="section-title" id="accrochage-title" data-reveal>Pièces</h2>
+          <p class="section-note" data-reveal>
+            Une sélection de pièces disponibles. Chacune garde la trace de la main qui l’a faite :
+            une coulure, une irrégularité — <em class="serif">un aléa.</em>
+          </p>
+        </header>
+
+        <!-- rempli par home.ts depuis src/data.ts -->
+        <div class="hang" data-hang></div>
+
+        <div class="accrochage__more" data-reveal>
+          <a class="round-link" href="collection.html">
+            <span class="round-link__inner">
+              <span class="caps">Toute la collection</span>
+              <span class="serif"><em>en cercle</em></span>
+              <span aria-hidden="true" class="round-link__arrow">→</span>
+            </span>
+          </a>
+        </div>
+      </section>
+
+      <!-- ===================== LE GESTE ===================== -->
+      <section class="geste" aria-labelledby="geste-title">
+        <div class="geste__media" data-reveal>
+          <video class="geste__video" muted loop playsinline preload="none" poster="/media/geste-poster.jpg" aria-label="Découpe, émaillage et cuisson à l'atelier.">
+            <source src="/media/geste.mp4" type="video/mp4" />
+          </video>
+          <picture class="geste__photo">
+            <source srcset="/media/atelier-1024.webp" type="image/webp" />
+            <img src="/media/atelier.jpg" alt="Une pièce en céramique observée à l'atelier." loading="lazy" width="2048" height="1152" />
+          </picture>
+        </div>
+        <div class="geste__text">
+          <p class="label" data-reveal>(Le geste)</p>
+          <h2 class="geste__title serif" id="geste-title" data-reveal>
+            Façonner, émailler,<br /><em>attendre le four.</em>
+          </h2>
+          <p data-reveal style="--d: .1s">
+            Rien n’est tout à fait pareil deux fois. La terre bouge, l’émail coule, le four décide
+            un peu. C’est ce qui donne aux pièces leur caractère — et à l’atelier son nom.
+          </p>
+        </div>
+      </section>
+
+      <!-- ===================== ATELIERS ===================== -->
+      <section class="ateliers" id="ateliers" aria-labelledby="ateliers-title">
+        <header class="section-head">
+          <p class="label" data-reveal>(Ateliers)</p>
+          <h2 class="section-title" id="ateliers-title" data-reveal>Ateliers</h2>
+          <p class="section-note" data-reveal>
+            Mettre les mains dans la terre. Initiations et soirées autour de la céramique,
+            à l’atelier, rue Rebeval.
+          </p>
+        </header>
+
+        <ol class="program">
+          <li data-reveal>
+            <a href="https://monatelier.app/atelier/aleas-ceramique-75019-paris/activite/47133faf-3197-4c5a-a7d5-4d659469735a" target="_blank" rel="noopener">
+              <span class="program__n caps">01</span>
+              <span class="program__name">Initiation au modelage</span>
+              <span class="program__info caps">2 h</span>
+              <span class="program__price">50 €</span>
+              <span class="program__go caps">Réserver ↗</span>
+            </a>
+          </li>
+          <li data-reveal>
+            <a href="https://monatelier.app/atelier/aleas-ceramique-75019-paris/activite/d2d47794-e8eb-400b-a86b-10abda480074" target="_blank" rel="noopener">
+              <span class="program__n caps">02</span>
+              <span class="program__name">Initiation kids <em class="serif">— découverte du modelage</em></span>
+              <span class="program__info caps">1 h 30</span>
+              <span class="program__price">35 €</span>
+              <span class="program__go caps">Réserver ↗</span>
+            </a>
+          </li>
+          <li data-reveal>
+            <a href="https://monatelier.app/atelier/aleas-ceramique-75019-paris/activite/f2ab9a7f-6915-4583-85dd-bb10b189ca2a" target="_blank" rel="noopener">
+              <span class="program__n caps">03</span>
+              <span class="program__name">Apéro céramique</span>
+              <span class="program__info caps">2 h</span>
+              <span class="program__price program__price--soon">Dates à venir</span>
+              <span class="program__go caps">Voir ↗</span>
+            </a>
+          </li>
+        </ol>
+        <p class="program__foot label" data-reveal>
+          Réservation sur Mon Atelier · Paiement sur place · Annulation jusqu’à 72 h avant
+        </p>
+      </section>
+
+      <!-- ===================== LE LIEU ===================== -->
+      <section class="lieu" id="lieu" aria-labelledby="lieu-title">
+        <p class="label" data-reveal>(Le lieu)</p>
+        <div class="lieu__grid">
+          <h2 class="lieu__address" id="lieu-title" data-reveal>
+            <a href="https://www.google.com/maps/search/?api=1&query=79%2C%20Rue%20Rebeval%2C%2075019%20Paris" target="_blank" rel="noopener">
+              79, rue Rebeval<br />75019 Paris <span class="lieu__arrow" aria-hidden="true">↗</span>
+            </a>
+          </h2>
+          <div class="lieu__text">
+            <p class="serif lieu__lede" data-reveal>
+              Un atelier de céramique partagé à Belleville, <em>fondé par deux céramistes.</em>
+            </p>
+            <p data-reveal style="--d: .1s">
+              Le lieu accueille leurs pratiques de création, et ouvre ses portes pour des initiations,
+              des ateliers et des événements autour de la céramique et de l’artisanat.
+            </p>
+            <dl class="lieu__contact" data-reveal style="--d: .15s">
+              <div><dt class="label">Écrire</dt><dd><a class="ulink" href="mailto:info@aleasceramique.fr">info@aleasceramique.fr</a></dd></div>
+              <div><dt class="label">Appeler</dt><dd><a class="ulink" href="tel:+33760132868">07 60 13 28 68</a></dd></div>
+              <div><dt class="label">Suivre</dt><dd><a class="ulink" href="https://www.instagram.com/aleas.ceramique/" target="_blank" rel="noopener">@aleas.ceramique ↗</a></dd></div>
+              <div><dt class="label">Venir</dt><dd><a class="ulink" href="https://www.google.com/maps/search/?api=1&query=79%2C%20Rue%20Rebeval%2C%2075019%20Paris" target="_blank" rel="noopener">Itinéraire ↗</a></dd></div>
+            </dl>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===================== PIED DE PAGE ===================== -->
+    <footer class="site-footer">
+      <p class="site-footer__bye serif" data-reveal>À bientôt <em>rue Rebeval.</em></p>
+      <div class="site-footer__row caps">
+        <span>© 2026 Aléas Céramique</span>
+        <a class="ulink" href="https://liv-brandberg-ceramic.sumupstore.com/" target="_blank" rel="noopener">Boutique en ligne ↗</a>
+        <a class="ulink" href="https://monatelier.app/atelier/aleas-ceramique-75019-paris" target="_blank" rel="noopener">Réserver un atelier ↗</a>
+        <a class="ulink" href="https://www.instagram.com/aleas.ceramique/" target="_blank" rel="noopener">Instagram ↗</a>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/home.ts"></script>
+  </body>
+</html>

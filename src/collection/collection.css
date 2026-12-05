@@ -97,7 +97,6 @@ body.collection { overflow: hidden; overscroll-behavior: none; }
 .portal:hover .portal__center { transform: scale(1.06); }
 .portal__title {
   font-family: var(--serif);
-  font-style: italic;
   font-size: clamp(28px, 2.4vw, 36px);
   line-height: 1;
 }

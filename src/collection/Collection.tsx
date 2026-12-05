@@ -157,7 +157,7 @@ export default function Collection() {
       {/* ---- Rideau d'arrivée ---- */}
       <div className="curtain" aria-hidden={ready}>
         <p className="curtain__title serif">
-          La collection <em>en cercle</em>
+          La collection en cercle
         </p>
         <p className="curtain__count caps">{String(Math.round(progress * 100)).padStart(2, "0")} %</p>
       </div>
@@ -165,7 +165,7 @@ export default function Collection() {
       {/* ---- Transition vers la boutique ---- */}
       <div className={`exit${leaving ? " is-on" : ""}`} aria-hidden="true">
         <span className="serif">
-          Liv Brandberg <em>Céramique</em>
+          Liv Brandberg Céramique
         </span>
       </div>
 

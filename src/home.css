@@ -225,7 +225,6 @@
   color: var(--ink-2);
   padding-bottom: 0.4em;
 }
-.section-note em { font-size: 1.25em; color: var(--ink); }
 
 /* --------------------------------------------------------------------------
    L'ACCROCHAGE — accrochage « salon », décalé comme sur un mur
@@ -397,10 +396,10 @@
   font-weight: 500;
   transition: transform 0.6s var(--ease);
 }
-.program__name em { font-weight: 400; letter-spacing: 0; }
+.program__sub { font-weight: 400; color: var(--muted); }
 .program a:hover .program__name { transform: translateX(14px); }
 .program__price { font-size: 20px; font-variant-numeric: tabular-nums; }
-.program__price--soon { font-family: var(--serif); font-style: italic; font-size: 20px; }
+.program__price--soon { font-size: 16px; color: var(--muted); }
 .program__go { justify-self: end; }
 .program__foot { margin: 16px var(--pad) 0; }
 

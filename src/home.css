@@ -181,26 +181,6 @@
 @keyframes spin { to { transform: rotate(360deg); } }
 
 /* --------------------------------------------------------------------------
-   BANDEAU DÉFILANT
-   -------------------------------------------------------------------------- */
-.marquee {
-  margin-top: clamp(56px, 8vw, 110px);
-  border-top: 1px solid var(--ink);
-  border-bottom: 1px solid var(--ink);
-  overflow: hidden;
-  padding: 13px 0 12px;
-}
-.marquee__track {
-  display: flex;
-  width: max-content;
-  gap: 28px;
-  align-items: center;
-  animation: marquee 48s linear infinite;
-}
-.marquee__track i { font-style: normal; color: var(--glaze); }
-@keyframes marquee { to { transform: translate3d(-50%, 0, 0); } }
-
-/* --------------------------------------------------------------------------
    MANIFESTE
    -------------------------------------------------------------------------- */
 .manifeste {
@@ -476,13 +456,6 @@
    PIED DE PAGE
    -------------------------------------------------------------------------- */
 .site-footer { padding: 0 var(--pad) calc(18px + env(safe-area-inset-bottom)); }
-.site-footer__bye {
-  margin: 0 0 clamp(60px, 8vw, 120px);
-  text-align: center;
-  font-size: clamp(52px, 10vw, 170px);
-  line-height: 0.95;
-  letter-spacing: -0.02em;
-}
 .site-footer__row {
   display: flex;
   flex-wrap: wrap;
@@ -514,8 +487,6 @@
   .hero__photo { display: none; }
   .hero__video { display: block; }
   .badge { top: auto; bottom: 44px; left: auto; right: -10px; width: 112px; }
-
-  .marquee { margin-top: 64px; }
 
   .manifeste { display: block; }
   .manifeste .label { margin-bottom: 18px; }
